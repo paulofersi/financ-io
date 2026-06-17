@@ -1,0 +1,8 @@
+# Copie para android/local.properties e preencha os valores.
+# O arquivo local.properties NÃO vai para o Git.
+
+sdk.dir=C\:\\caminho\\para\\Android\\Sdk
+flutter.sdk=C\:\\caminho\\para\\flutter
+
+# Google Maps — Credenciais → API key (Maps SDK for Android + Geocoding)
+MAPS_API_KEY=SUA_CHAVE_DO_GOOGLE_MAPS_AQUI

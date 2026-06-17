@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "690888813239",
+    "project_id": "financ-io",
+    "storage_bucket": "financ-io.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690888813239:android:c8efccfb2d553709b0bb32",
+        "android_client_info": {
+          "package_name": "com.example.financ_io"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "690888813239-vedbi0e6kq5oonn5q0dnr2ng2a0rds27.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfDgAnZgqCpPBsYUZ7heXjMt6KPcLodM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "690888813239-ateau7pl4p6tmkrmcabn6sf6nodhuem0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

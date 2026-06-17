@@ -1,0 +1,58 @@
+name: financ_io
+description: App de controle financeiro pessoal
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.6.0
+  firebase_storage: ^12.4.0
+  google_sign_in: ^6.2.2
+
+  # Estado e navegação
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+
+  # UI
+  flutter_animate: ^4.5.2
+  fl_chart: ^0.70.2
+  lottie: ^3.3.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+
+  # Localização
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+  google_maps_flutter: ^2.10.0
+
+  # Utilidades
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.3
+
+  lib_awesome_currency_api:
+    git:
+      url: https://github.com/paulofersi/lib_awesome_currency_api.git
+      ref: master
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  http: ^1.6.0
+  fake_cloud_firestore: ^3.1.0
+  firebase_auth_mocks: ^0.14.2
+  google_sign_in_mocks: ^0.3.0
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
