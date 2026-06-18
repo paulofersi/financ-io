@@ -21,21 +21,22 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBfDgAnZgqCpPBsYUZ7heXjMt6KPcLodM8',
-    appId: '1:690888813239:android:c8efccfb2d553709b0bb32',
+    apiKey: 'AIzaSyA155cjOHiw3FILU3bvXFz0iXRCDhRk12c',
+    appId: '1:690888813239:android:ed147006beaf9309b0bb32',
     messagingSenderId: '690888813239',
     projectId: 'financ-io',
     storageBucket: 'financ-io.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB2XnATPF5sAuJ1OhVidIo3P5cR7DzKbL8',
-    appId: '1:690888813239:ios:7f472dc8c54ad34db0bb32',
+    apiKey: 'AIzaSyA8TCyT8HEHtEj46YD0CZjDLisTVorsvkU',
+    appId: '1:690888813239:ios:e70e652ac2c75a54b0bb32',
     messagingSenderId: '690888813239',
     projectId: 'financ-io',
     storageBucket: 'financ-io.firebasestorage.app',
     androidClientId: '690888813239-8t4vc0ljjnq7ro06vak9t8plp5ma0d3i.apps.googleusercontent.com',
-    iosBundleId: 'com.example.financIo',
+    iosBundleId: 'com.paulofersi.financio',
+    iosClientId: '690888813239-cvsh658ftnijicqkm2l479nmjheofk1j.apps.googleusercontent.com',
   );
 
   static const FirebaseOptions web = FirebaseOptions(

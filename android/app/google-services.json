@@ -7,12 +7,20 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:690888813239:android:c8efccfb2d553709b0bb32",
+        "mobilesdk_app_id": "1:690888813239:android:ed147006beaf9309b0bb32",
         "android_client_info": {
-          "package_name": "com.example.financ_io"
+          "package_name": "com.paulofersi.financio"
         }
       },
       "oauth_client": [
+        {
+          "client_id": "690888813239-sq59p6hmduhomm83up1u50m5k8209p73.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.paulofersi.financio",
+            "certificate_hash": "d9da536972278fa54e924f0d966057b7e84f9b5e"
+          }
+        },
         {
           "client_id": "690888813239-vedbi0e6kq5oonn5q0dnr2ng2a0rds27.apps.googleusercontent.com",
           "client_type": 3
@@ -20,7 +28,7 @@
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyBfDgAnZgqCpPBsYUZ7heXjMt6KPcLodM8"
+          "current_key": "AIzaSyA155cjOHiw3FILU3bvXFz0iXRCDhRk12c"
         }
       ],
       "services": {
@@ -29,6 +37,13 @@
             {
               "client_id": "690888813239-ateau7pl4p6tmkrmcabn6sf6nodhuem0.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "690888813239-cvsh658ftnijicqkm2l479nmjheofk1j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.paulofersi.financio"
+              }
             }
           ]
         }

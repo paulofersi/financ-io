@@ -1,1 +1,31 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"financ-io","appId":"1:690888813239:android:c8efccfb2d553709b0bb32","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"financ-io","configurations":{"android":"1:690888813239:android:c8efccfb2d553709b0bb32","ios":"1:690888813239:ios:7f472dc8c54ad34db0bb32","web":"1:690888813239:web:55519d5b6f23b1ddb0bb32"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "financ-io",
+          "appId": "1:690888813239:android:ed147006beaf9309b0bb32",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "financ-io",
+          "appId": "1:690888813239:ios:e70e652ac2c75a54b0bb32",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "financ-io",
+          "configurations": {
+            "android": "1:690888813239:android:ed147006beaf9309b0bb32",
+            "ios": "1:690888813239:ios:e70e652ac2c75a54b0bb32",
+            "web": "1:690888813239:web:55519d5b6f23b1ddb0bb32"
+          }
+        }
+      }
+    }
+  }
+}

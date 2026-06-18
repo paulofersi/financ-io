@@ -16,7 +16,7 @@ Use o modelo em `android/local.properties.example` se ainda não tiver o arquivo
 
 | Campo | Valor |
 |-------|--------|
-| **Package name** | `com.example.financ_io` |
+| **Package name** | `com.paulofersi.financio` |
 | **SHA-1 (debug)** | `D9:DA:53:69:72:27:8F:A5:4E:92:4F:0D:96:60:57:B7:E8:4F:9B:5E` |
 
 ## Passo a passo no Google Cloud Console
@@ -27,7 +27,7 @@ Use o modelo em `android/local.properties.example` se ainda não tiver o arquivo
    - (recomendado) **Geocoding API** — endereço ao marcar pin
 3. **APIs e serviços** → **Credenciais** → sua chave do Maps
 4. Em **Restrições de aplicativo** → **Apps Android** → **Adicionar**:
-   - Nome do pacote: `com.example.financ_io`
+   - Nome do pacote: `com.paulofersi.financio`
    - Impressão digital SHA-1: `D9:DA:53:69:72:27:8F:A5:4E:92:4F:0D:96:60:57:B7:E8:4F:9B:5E`
 5. Em **Restrições de API** → **Restringir chave** → marque pelo menos:
    - Maps SDK for Android
